@@ -2,6 +2,8 @@
 
 using Helpers;
 using Session02.Encapsulation;
+using Session02.Indexer;
+using Session02.Static;
 
 namespace Session02
 {
@@ -125,16 +127,16 @@ namespace Session02
 
 			#region Property with Private Setter
 
-			BankAccount account02 = new BankAccount("mariam", 1000, 5000)
-			{
-				Pin = 123
-			};
+			//BankAccount account02 = new BankAccount("mariam", 1000, 5000)
+			//{
+			//	Pin = 123
+			//};
 
 			//account02.Pin = 456;
 
 			//if(account02.HasBalance)
 			//	Console.WriteLine("has balance");
-		
+
 
 
 			#endregion
@@ -155,9 +157,84 @@ namespace Session02
 
 			#region ToDo List Example
 
+			//ToDoList toDoList = new ToDoList(4);
+			//toDoList[0] = "Go to work";
+			//toDoList[1] = "Eating";
+			//toDoList[2] = "Go tyo Gym";
+			//toDoList[3]= "Sleep";
+			//toDoList[4] = "Invalid";
+
+			//Console.WriteLine($"First Task : {toDoList[4]}");
+
 			#endregion
 
 			#region Library Example 
+			//Library Lib01 = new Library("City Lib");
+			//Lib01.AddNewBook(new Book("123-456", "C#"));
+			//Lib01.AddNewBook(new Book("789-456", "Java"));
+
+			////Console.WriteLine(Lib01[0]);
+			////Console.WriteLine(Lib01["123-456"]);
+			//Console.WriteLine(Lib01[99]);
+
+			#endregion
+
+			#endregion
+
+
+			#region Static 
+
+			#region Static Fields
+
+			//Student std01 = new Student("Mariam");
+			//Console.WriteLine($"After first std01 : Totalstd  = {Student.TotalStudent}");
+
+			//Student std02 = new Student("ahmed");
+			//Console.WriteLine($"After first std02 : Totalstd  = {Student.TotalStudent}");
+
+			//Console.WriteLine(std01.Name);
+
+
+
+
+			#endregion
+
+			#region Static Methods 
+
+			//Console.WriteLine($"At first {Counter.GetCount()}");
+
+			//Counter.Increment();
+			//Counter.Increment();
+			//Counter.Increment();
+
+
+			//Console.WriteLine($"After Increment {Counter.GetCount()}");
+
+
+			#endregion
+
+			#region Static Constructor 
+
+			//Product P1 = new Product("iphone", 30000);
+			//Console.WriteLine(P1);
+
+			//Console.WriteLine(Product.TotalProducts);
+
+
+			#endregion
+
+			#region Combining Static and Instance Members
+			Console.WriteLine($"First total account = {BankAccount.TotalAccount}");
+			Console.WriteLine($"First total bablane = {BankAccount.TotalBalance}");
+
+			BankAccount account01 = new BankAccount("mariam", 123, 3000);
+
+			Console.WriteLine("after create account");
+
+			Console.WriteLine($"First total account = {BankAccount.TotalAccount}");
+			Console.WriteLine($"First total bablane = {BankAccount.TotalBalance}");
+			BankAccount.TotalBalance = 2000;
+
 
 
 			#endregion

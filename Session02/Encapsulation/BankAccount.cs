@@ -8,16 +8,23 @@ namespace Session02.Encapsulation
 {
 	internal class BankAccount
 	{
+		private  int totalaccount = 0;
+		private decimal totalbalance = 0;
 		private int _accountNumber;
 		private decimal _balance;
 		private string _name;
+
+		public static int ToalAccount { get; private set; }
 
 		public BankAccount(string name,int accountnumber, decimal balance )
 		{
 			_name = name;
 			_accountNumber = accountnumber;
 			_balance = balance;
-		
+
+			//TotalAccount++;
+			//TotalBalance += balance;
+
 
 		}
 
@@ -62,6 +69,7 @@ namespace Session02.Encapsulation
 
 		#endregion
 
+		#region Property
 		//read/write property
 		//public int AccountNumber
 		//{
@@ -100,12 +108,13 @@ namespace Session02.Encapsulation
 		//
 		//public bool HasBalance => _balance > 0; //expression body syntax
 
-		public int? Pin { get; init; }
+		//public int? Pin { get; init; }
 
 		//public void ResetPassword()
 		//{
 		//	Pin = 123;
-		//}
+		//} 
+		#endregion
 
 
 	}
